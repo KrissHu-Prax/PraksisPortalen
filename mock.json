@@ -1,0 +1,78 @@
+{
+  "hero": {
+    "title": "Finn og match elev ↔ bedrift (demo)",
+    "subtitle": "Klikkbar pilot for utplassering i tømrerfaget (Akershus)."
+  },
+  "howto": [
+    "Elev: Åpne «Bedrifter», velg en bedrift og trykk «Søk plass».",
+    "Se bedriftsside: beskrivelse, typiske oppdrag og ledige plasser.",
+    "Lærer: Gå til «Lærer»-fanen for å se og godkjenne koblingen."
+  ],
+  "elev": {
+    "navn": "Emil Bygg",
+    "program": "Bygg- og anleggsteknikk",
+    "trinn": "Vg2",
+    "by": "Lillestrøm, Akershus",
+    "omMeg": "Engasjert elev som liker å jobbe praktisk og lære mer om konstruksjon og trearbeid.",
+    "ferdigheter": [
+      "Bruk av håndverktøy",
+      "Enkle tegninger",
+      "Sikkerhet på byggeplass"
+    ],
+    "bilde": "https://images.unsplash.com/photo-1604014237744-4d71a11d6eac?w=200&q=80"
+  },
+  "bedrifter": [
+    {
+      "id": 1,
+      "navn": "Akershus Byggmesterlag",
+      "by": "Lillestrøm, Akershus",
+      "fagfelt": "Tømrerarbeid",
+      "ledige": 2,
+      "teaser": "Oppføring av eneboliger og småhus i regionen.",
+      "beskrivelse": "Hos oss lærer du grunnleggende konstruksjon, reisverk og isolasjon på ekte byggeprosjekter i nærområdet.",
+      "oppdrag": [
+        "Reisverk",
+        "Isolering",
+        "Montering av vinduer"
+      ],
+      "kontakt": "post@byggmesterlag.no"
+    },
+    {
+      "id": 2,
+      "navn": "Romerike Rehab",
+      "by": "Jessheim, Akershus",
+      "fagfelt": "Rehabilitering",
+      "ledige": 1,
+      "teaser": "Rehabilitering av boliger og mindre næringsbygg.",
+      "beskrivelse": "Vi spesialiserer oss på oppussing og oppgradering av eldre bygg. Her får du erfaring med rivingsarbeid, gjenbruk og moderne løsninger.",
+      "oppdrag": [
+        "Rivingsarbeid",
+        "Gipsmontering",
+        "Etterisolering"
+      ],
+      "kontakt": "kontakt@romerikerehab.no"
+    },
+    {
+      "id": 3,
+      "navn": "TreTeam Prosjekt AS",
+      "by": "Sandvika, Akershus",
+      "fagfelt": "Større bygg",
+      "ledige": 3,
+      "teaser": "Jobber med skoler, barnehager og kontorbygg.",
+      "beskrivelse": "Du får erfaring fra store byggeplasser, samarbeid i team og HMS-rutiner.",
+      "oppdrag": [
+        "Montering av prefabrikkerte elementer",
+        "Reisverk til større bygg",
+        "Arbeid i høyden"
+      ],
+      "kontakt": "hei@treteam.no"
+    }
+  ],
+  "koblinger": [
+    {
+      "bedriftId": 1,
+      "status": "Venter godkjenning",
+      "kommentar": "Søknad mottatt"
+    }
+  ]
+}
